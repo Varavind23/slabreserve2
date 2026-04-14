@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — SlabReserve</title>
+  <meta name="description" content="Log in to your SlabReserve account." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-inner">
+      <div class="nav-logo-group">
+        <a href="/" class="nav-logo" id="nav-logo">SlabReserve</a>
+        <span class="nav-est-badge">EST. 2026</span>
+      </div>
+      <div class="nav-divider" aria-hidden="true"></div>
+      <div class="nav-links" id="nav-links">
+        <a href="buy.html" class="nav-link" id="nav-buy">Buy on SlabReserve</a>
+        <a href="inventory.html" class="nav-link" id="nav-inventory">Inventory</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="team.html" class="nav-link" id="nav-team">Team</a>
+      </div>
+      <button class="nav-mobile-toggle" id="nav-mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <a href="buy.html" class="mobile-menu-link">Buy on SlabReserve</a>
+      <a href="inventory.html" class="mobile-menu-link">Inventory</a>
+      <a href="about.html" class="mobile-menu-link">About</a>
+      <a href="team.html" class="mobile-menu-link">Team</a>
+    </div>
+  </div>
+
+  <!-- Login -->
+  <main class="login-page">
+    <div class="login-card">
+
+      <!-- Brand -->
+      <div class="login-brand">
+        <a href="/" class="nav-logo">SlabReserve</a>
+        <span class="nav-est-badge">EST. 2026</span>
+      </div>
+
+      <h1 class="login-heading">Welcome Back</h1>
+
+      <!-- Email -->
+      <div class="login-field">
+        <input
+          type="email"
+          id="login-email"
+          class="login-input"
+          placeholder="Email address"
+          autocomplete="email"
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="login-field">
+        <input
+          type="password"
+          id="login-password"
+          class="login-input login-input-password"
+          placeholder="Password"
+          autocomplete="current-password"
+        />
+        <button class="login-eye" id="login-eye" type="button" aria-label="Show password">
+          <!-- Eye: shown when password is hidden -->
+          <svg class="eye-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <!-- Eye-off: shown when password is visible -->
+          <svg class="eye-off-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+            <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+            <line x1="1" y1="1" x2="23" y2="23"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Log In button -->
+      <button type="button" class="btn btn-primary login-submit">
+        Log In
+        <span class="btn-shine"></span>
+      </button>
+
+      <!-- Footer links -->
+      <p class="login-footer-text">
+        Don't have an account? <a href="signup.html" class="login-link">Sign up</a>
+      </p>
+      <p class="login-footer-text">
+        <a href="#" class="login-link login-link-dim">Forgot password?</a>
+      </p>
+
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+  <script>
+    (function () {
+      var eye = document.getElementById('login-eye');
+      var pwd = document.getElementById('login-password');
+      if (!eye || !pwd) return;
+      eye.addEventListener('click', function () {
+        var visible = pwd.type === 'text';
+        pwd.type = visible ? 'password' : 'text';
+        eye.classList.toggle('is-visible', !visible);
+        eye.setAttribute('aria-label', visible ? 'Show password' : 'Hide password');
+      });
+    }());
+  </script>
+
+</body>
+</html>

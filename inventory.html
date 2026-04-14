@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory — SlabReserve</title>
+  <meta name="description" content="Browse live graded card inventory on SlabReserve. Coming soon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-inner">
+      <div class="nav-logo-group">
+        <a href="/" class="nav-logo" id="nav-logo">SlabReserve</a>
+        <span class="nav-est-badge">EST. 2026</span>
+      </div>
+      <div class="nav-divider" aria-hidden="true"></div>
+      <div class="nav-links" id="nav-links">
+        <a href="buy.html" class="nav-link" id="nav-buy">Buy on SlabReserve</a>
+        <a href="inventory.html" class="nav-link active" id="nav-inventory">Inventory</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="team.html" class="nav-link" id="nav-team">Team</a>
+      </div>
+      <button class="nav-mobile-toggle" id="nav-mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <a href="buy.html" class="mobile-menu-link">Buy on SlabReserve</a>
+      <a href="inventory.html" class="mobile-menu-link">Inventory</a>
+      <a href="about.html" class="mobile-menu-link">About</a>
+      <a href="team.html" class="mobile-menu-link">Team</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inventory-hero">
+    <div class="hero-glow" aria-hidden="true">
+      <div class="glow-orb glow-orb-1"></div>
+      <div class="glow-orb glow-orb-2"></div>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-headline animate-in" data-delay="0">Inventory</h1>
+      <p class="hero-subheadline animate-in" data-delay="1">Live inventory browser coming soon.</p>
+      <div class="hero-ctas animate-in" data-delay="2">
+        <a href="mailto:contact@slabreserve.com" class="btn btn-secondary" id="cta-contact-inventory">Contact Us for More Info</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <p class="footer-brand-text">Built by SlabReserve. The official exchange for graded cards.</p>
+      <div class="footer-legal">
+        <a href="terms.html" class="footer-legal-link" id="footer-terms">Terms</a>
+        <a href="privacy.html" class="footer-legal-link" id="footer-privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
